@@ -1,0 +1,14 @@
+@warning_not_enough_items_to_trade = 嘗試購買 {0}，但沒有所需資源。
+@warning_no_space_to_plant = 嘗試種植 {0}，但地塊上已有植物。
+@warning_cant_plant_on_ground = 不能在 {1} 上種植 {0}。
+@warning_missing_seed = 沒有種植 {0} 所需的物品。
+@warning_no_item_to_use = 嘗試使用 {0} 但數量不足。
+@warning_failed_swap_wrap = 嘗試跨過農場邊界進行交換，但這是不允許的。
+@warning_failed_swap_unswappable = 嘗試交換 {0}，但這是不可交換的。
+@warning_weird_substance_not_divisible = 你使用的奇異物質數量與創建迷宮所需的數量不完全一致。別忘了，所需的奇異物質數量會隨着迷宮升級而增加。
+
+若要生成一個全尺寸的迷宮，請執行：
+`plant(Entities.Bush)
+substance = get_world_size() * 2**(num_unlocked(Unlocks.Mazes) - 1)
+use_item(Items.Weird_Substance, substance)`
+@warning_recursive_simulation = 模擬和排行榜運行不能在其他模擬和排行榜運行中啟動。

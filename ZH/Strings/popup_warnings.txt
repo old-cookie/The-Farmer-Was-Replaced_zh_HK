@@ -1,0 +1,13 @@
+@popup_warning_delete_files = 是否要永久刪除 {0}？此操作無法撤銷。
+@popup_warning_delete_save = 確定要刪除 {0} 嗎？
+@delete = 刪除
+@cancel = 取消
+@popup_warning_exit_game = 退出前是否要保存？
+@popup_warning_load_game = 加載前是否要保存？
+@save = 保存
+@don't save = 不保存
+@popup_warning_corrupted_save = 加載 {0} 時似乎出了問題。查看有關備份的部分以獲取更多資訊。
+@popup_warning_failed_read_save = 讀取 {0} 的存檔文件失敗。請確保關閉所有其他正在訪問這些文件的程序，然後重試。
+@popup_warning_failed_write_save = 寫入 {0} 的存檔文件失敗。請確保關閉所有其他正在訪問這些文件的程序，然後重試。
+@ok = 好的
+@popup_warning_old_save = 這份存檔來自舊版遊戲。由於我們重做了科技樹，因此所有升級均已被重置，以便更好地匹配新的遊戲進程。

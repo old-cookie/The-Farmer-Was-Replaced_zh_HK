@@ -1,0 +1,14 @@
+@item_tooltip_template_amount = 擁有數量：{0}
+@item_descr_carrot = 通過收穫紅蘿蔔獲得。
+@item_descr_fertilizer = 調用 `use_item(Items.Fertilizer)` 可使植物的剩餘生長時間立即縮短 2 秒。
+@item_descr_weird_substance = 對灌木調用 `use_item(Items.Weird_Substance)` 來生成一個迷宮，或對其他植物調用來切換其感染狀態。從受感染的植物中獲得。給植物施肥會使其受到感染。
+@item_descr_gold = 在迷宮的寶箱中找到。
+@item_descr_hay = 通過割草獲得。
+@item_descr_piggy = 此物品已從遊戲中移除。
+@item_descr_power = 通過收穫向日葵獲得。無人機會自動使用它來以兩倍的速度移動。
+@item_descr_pumpkin = 通過收穫南瓜獲得。
+@item_descr_water = 通過調用 `use_item(Items.Water)` 來給地塊澆水。
+@item_descr_wood = 從灌木和樹中獲得。
+@item_descr_cactus = 通過收穫已排序的仙人掌獲得。
+@item_descr_cactus_seed = 此物品已從遊戲中移除。
+@item_descr_bone = 一種遠古生物的骨頭。
